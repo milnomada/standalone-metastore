@@ -1,9 +1,9 @@
-# Standalone Metastore
+# Standalone Metastore
 
 Build an Hive Metastore docker image using custom Hive Metastore versions.
 
 Motivation behind this project is add the ability of using wider range of versions when building the Hive Metastore image.
-As provided by the [milnomada/hive-metastore]() project, due to limited source package versions, the hive metastore can be build using `3.3.0` or `4.2.0` versions as present on the [Hive downloads repository](https://downloads.apache.org/hive/).
+As provided by the [milnomada/hive-metastore](https://github.com/milnomada/hive-metastore) project, due to limited source package versions, the hive metastore can be build using `3.3.0` or `4.2.0` versions as present on the [Hive downloads repository](https://downloads.apache.org/hive/).
 
 The base source for this project has been obtained from [this](https://github.com/apache/hive/tree/master/standalone-metastore/packaging/src/docker) project in apache Hive Github repository.
 
@@ -16,3 +16,4 @@ The base source for this project has been obtained from [this](https://github.co
 - Postgres support
 - Apply [HIVE-28487](https://issues.apache.org/jira/browse/HIVE-28487) patch
 - Replace `eclipse-temurin:21` by `openjdk:22` as base image
+- Use AWS sdk v2 in [bundle:2.43.0](https://mvnrepository.com/artifact/software.amazon.awssdk/bundle/2.43.0)
