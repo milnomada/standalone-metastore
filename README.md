@@ -2,10 +2,10 @@
 
 Build an Hive Metastore docker image using custom Hive Metastore versions.
 
-Motivation behind this project is add the ability of using wider range of versions when building the Hive Metastore image.
-As provided by the [milnomada/hive-metastore](https://github.com/milnomada/hive-metastore) project, due to limited source package versions, the hive metastore can be build using `3.3.0` or `4.2.0` versions as present on the [Hive downloads repository](https://downloads.apache.org/hive/).
+The motivation behind this project is to add the ability of using wider range of versions when building the Hive Metastore image.  
+As provided by the [milnomada/hive-metastore](https://github.com/milnomada/hive-metastore) project, due to limited source package versions, the hive metastore can be build using the only `3.3.0` or `4.2.0` versions present on the [Hive downloads repository](https://downloads.apache.org/hive/).
 
-The base source for this project has been obtained from [this](https://github.com/apache/hive/tree/master/standalone-metastore/packaging/src/docker) project in apache Hive Github repository.
+The base source for this project has been obtained from [this](https://github.com/apache/hive/tree/master/standalone-metastore/packaging/src/docker) Apache Hive Github repository.
 
 ## Changes
 
